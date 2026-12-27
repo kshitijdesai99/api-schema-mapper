@@ -1,6 +1,6 @@
 # API Schema Mapper
 
-Predictable, bidirectional mapping between API payloads and form state.
+This JavaScript library converts nested API responses into editable form fields. When a user saves a form, it can send only the values they changed or removed.
 
 ```text
 API response -> normalize -> form data -> edit -> API payload
